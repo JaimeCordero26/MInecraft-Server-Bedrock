@@ -1,0 +1,6 @@
+test_name,total_samples,avg_response_time_ms,min_response_time_ms,max_response_time_ms,throughput_per_sec,error_rate_percent
+baseline,30,1.8,0,22,.95,100.0
+heavy,120,1.1,0,15,2.58,100.0
+light,50,1.4,0,16,1.36,100.0
+moderate,1,15.0,15,15,1.0,100.0
+stress,150,1.0,0,16,3.67,100.0

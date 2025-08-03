@@ -1,0 +1,25 @@
+ 
+# Logs
+*.log
+logs/
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Archivos de sistema Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Credenciales
+*.key
+*.pem
+config.json
+
+# Archivos de backup
+*.bak
+*~
+
+# JMeter
+jmeter.log
